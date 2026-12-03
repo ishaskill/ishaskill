@@ -14,14 +14,28 @@ A passionate Computer Science graduate from India, interested in software develo
 - 💡 I enjoy learning new technologies and building practical projects.
 - 🎯 Looking for opportunities as a Software Developer / Java Developer.
 
-**Core Concepts**
+## 🛠️ Languages and Tools
+
+### 💻 Programming Languages
+
+![C++ and Java](https://skillicons.dev/icons?i=cpp,java)
+
+### 🌐 Web Technologies
+
+![HTML CSS JavaScript React](https://skillicons.dev/icons?i=html,css,js,react)
+
+### 🗄️ Database and Framework
+
+![MySQL and .NET](https://skillicons.dev/icons?i=mysql,dotnet)
+
+
+### 🧠 Core Concepts
 
 - Object-Oriented Programming (OOP)
 - Data Structures & Algorithms
 - DBMS and SQL
 - Machine Learning Fundamentals
 - Natural Language Processing
-
 
 
 
